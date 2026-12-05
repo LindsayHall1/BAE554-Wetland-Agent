@@ -1,0 +1,9 @@
+{
+  "case_id": "T08",
+  "repetition": 3,
+  "prompt": "My influent TSS is 150 and my effluent TSS is 30. My target removal is 80%. Evaluate performance.",
+  "session_id": "wetland-eval-68f8e4dfabfd4593bb560558e350179b",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

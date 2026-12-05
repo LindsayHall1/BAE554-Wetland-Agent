@@ -1,0 +1,9 @@
+{
+  "case_id": "T06",
+  "repetition": 2,
+  "prompt": "Influent TSS is 100 mg/L and effluent TSS is 125 mg/L. The target is 80%. Is something wrong?",
+  "session_id": "wetland-eval-df2aeaf5001c4f9c8a1440c362449dcb",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

@@ -1,0 +1,9 @@
+{
+  "case_id": "T04",
+  "repetition": 2,
+  "prompt": "My influent TSS is 100 mg/L and my effluent TSS is 0 mg/L. My target is 80%. Evaluate my wetland.",
+  "session_id": "wetland-eval-12574d15eeea4258aad43bcf0d687960",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

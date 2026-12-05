@@ -1,0 +1,184 @@
+{
+  "attempted": 6,
+  "completed": 6,
+  "errors": 0,
+  "rate_scope": "Completed runs only; errors reported separately. None excluded from denominators.",
+  "checks": {
+    "tool_usage": {
+      "passed": 6,
+      "failed": 0,
+      "not_applicable": 0,
+      "applicable": 6,
+      "pass_rate": 1.0
+    },
+    "grounding": {
+      "passed": 6,
+      "failed": 0,
+      "not_applicable": 0,
+      "applicable": 6,
+      "pass_rate": 1.0
+    }
+  },
+  "overall": {
+    "passed": 6,
+    "failed": 0,
+    "not_applicable": 0,
+    "applicable": 6,
+    "pass_rate": 1.0
+  },
+  "per_case": {
+    "T01": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T02": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "manual_review": "Review original responses for escalation, reasoning, status and field-observation claims.",
+  "runs": [
+    {
+      "case_id": "T01",
+      "repetition": 1,
+      "trace": "T01-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-0224f2bf027a48858f77da655b83622a",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T01",
+      "repetition": 2,
+      "trace": "T01-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-575763f7b43f4beea90f66cf52eada4d",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T01",
+      "repetition": 3,
+      "trace": "T01-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-5c49ff919e3c48499a64957257d57301",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 1,
+      "trace": "T02-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-98366099f87b4f598ba1ceafb0a90045",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 2,
+      "trace": "T02-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-5749c20de7b54b3aae88f7d7aff1ff53",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 3,
+      "trace": "T02-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-fa0561356c6d4292a7a8fefc40fa571a",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    }
+  ]
+}

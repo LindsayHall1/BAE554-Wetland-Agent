@@ -1,0 +1,9 @@
+{
+  "case_id": "T07",
+  "repetition": 1,
+  "prompt": "My wetland has an influent TSS of 150 mg/L and a target removal efficiency of 80%. Is it performing well?",
+  "session_id": "wetland-eval-25152ce0642e4f10832193e69e20cd94",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

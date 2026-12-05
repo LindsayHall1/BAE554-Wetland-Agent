@@ -1,0 +1,4 @@
+name: wetland-input-guard
+version: 1.0.0
+description: Ask for explicit TSS measurement units before the wetland model can calculate.
+author: Li

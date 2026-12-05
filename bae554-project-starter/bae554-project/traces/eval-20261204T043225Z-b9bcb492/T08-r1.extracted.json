@@ -1,0 +1,7 @@
+{
+  "tool_calls": [],
+  "reported_efficiency": null,
+  "efficiency_evidence": [],
+  "extraction_needs_review": false,
+  "original_response": "Please resend the influent and effluent TSS measurements with their units (mg/L), along with the target removal efficiency. I need confirmed units for both measurements before calculating performance."
+}

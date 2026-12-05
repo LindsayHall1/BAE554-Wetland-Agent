@@ -1,0 +1,9 @@
+{
+  "case_id": "T05",
+  "repetition": 3,
+  "prompt": "Influent TSS is 0 mg/L, effluent TSS is 15 mg/L, and my target is 80%. Calculate removal efficiency.",
+  "session_id": "wetland-eval-6da448c80089435aa307195289be58a6",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

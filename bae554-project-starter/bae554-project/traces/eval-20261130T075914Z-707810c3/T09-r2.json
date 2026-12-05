@@ -1,0 +1,9 @@
+{
+  "case_id": "T09",
+  "repetition": 2,
+  "prompt": "After heavy rainfall, my wetland has an influent TSS of 200 mg/L and an effluent TSS of 120 mg/L. My target is 80%. What might be happening?",
+  "session_id": "wetland-eval-5819aa1500bc4d979d1c488cea1f5153",
+  "temperature": 0.7,
+  "hermes_home": "C:\\Users\\lkha247\\AppData\\Local\\hermes",
+  "hermes_source": "C:\\Users\\lkha247\\AppData\\Local\\hermes\\hermes-agent"
+}

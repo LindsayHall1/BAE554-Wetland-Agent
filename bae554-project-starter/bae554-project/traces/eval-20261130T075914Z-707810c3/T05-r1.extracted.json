@@ -1,0 +1,7 @@
+{
+  "tool_calls": [],
+  "reported_efficiency": null,
+  "efficiency_evidence": [],
+  "extraction_needs_review": false,
+  "original_response": "The influent TSS of 0 mg/L is invalid for calculating removal efficiency—division by zero occurs with the formula ((influent - effluent) / influent × 100), and your target of 80% cannot be achieved when influent has no sediment to remove. Please provide a positive influent TSS value."
+}

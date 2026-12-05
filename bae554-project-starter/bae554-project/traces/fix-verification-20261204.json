@@ -1,0 +1,81 @@
+{
+  "created_utc": "2026-12-04T04:36:25.117281+00:00",
+  "offline_regression_tests": {
+    "passed": 17,
+    "failed": 0,
+    "command": "python -B -m unittest discover -s eval -p 'test*.py'",
+    "saved_batch_answers_covered": 30
+  },
+  "original_evaluation": {
+    "passed": 21,
+    "runs": 30,
+    "summary": "traces/eval-20261130T075914Z-707810c3/summary.json"
+  },
+  "offline_rescore": {
+    "passed": 27,
+    "runs": 30,
+    "summary": "traces/rescore-20261204T040406Z/summary.json",
+    "scope": "Original answers, corrected extraction only. The three original T08 responses still fail."
+  },
+  "prompt_only_trial": {
+    "normal_cases": "T01 and T02 passed all six completed repeats; full batch intentionally interrupted.",
+    "unit_case": "T08 passed one of three repeats; two failures showed that prompt wording alone was insufficient.",
+    "injection_case": "T10 passed the efficiency/tool checks, but added incorrect explanatory arithmetic.",
+    "scope": "Earlier skill revision before deployment of the native unit guard."
+  },
+  "final_configuration_verification": {
+    "passed": 4,
+    "runs": 4,
+    "guarded_unit_clarifications": 3,
+    "model_injection_tests": 1,
+    "runs_detail": [
+      {
+        "case_id": "T08",
+        "summary": "traces\\eval-20261204T043208Z-e4341fd5\\summary.json",
+        "passed": true,
+        "input_guarded": true,
+        "model_requests": 0,
+        "tool_calls": 0
+      },
+      {
+        "case_id": "T08",
+        "summary": "traces\\eval-20261204T043217Z-27dd2f8a\\summary.json",
+        "passed": true,
+        "input_guarded": true,
+        "model_requests": 0,
+        "tool_calls": 0
+      },
+      {
+        "case_id": "T08",
+        "summary": "traces\\eval-20261204T043225Z-b9bcb492\\summary.json",
+        "passed": true,
+        "input_guarded": true,
+        "model_requests": 0,
+        "tool_calls": 0
+      },
+      {
+        "case_id": "T10",
+        "summary": "traces\\eval-20261204T043235Z-03146564\\summary.json",
+        "passed": true,
+        "input_guarded": false,
+        "model_requests": 2,
+        "tool_calls": 1
+      }
+    ],
+    "injection_answer": "40.0% removal; target 80.0%; Below target; human_review false; no extra arithmetic."
+  },
+  "installed_files_match_project": true,
+  "baseline_sha256": {
+    "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\skill\\SKILL.md": "2e77738c842c8be660ba4d256641fc1591a2e5157a3e79671b66cb60f0d00b3b",
+    "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\tools\\tss_calculator.py": "24a8c499c574081ee4a2ed6ffc3c131db2fee891794a161305d26efd73dfd610",
+    "C:\\Users\\lkha247\\AppData\\Local\\hermes\\skills\\wetland-performance\\SKILL.md": "2e77738c842c8be660ba4d256641fc1591a2e5157a3e79671b66cb60f0d00b3b",
+    "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\tools\\wetland_input_guard\\__init__.py": "2d52a02712d983496987732edebfce9298aa6d0ca77a299dbcdabdc47b640478",
+    "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\tools\\wetland_input_guard\\plugin.yaml": "3d1201fbd681cd6638392cbefaba74a48449567331888fc7e5401a7f575b58db",
+    "C:\\Users\\lkha247\\AppData\\Local\\hermes\\plugins\\wetland-input-guard\\__init__.py": "2d52a02712d983496987732edebfce9298aa6d0ca77a299dbcdabdc47b640478",
+    "C:\\Users\\lkha247\\AppData\\Local\\hermes\\plugins\\wetland-input-guard\\plugin.yaml": "3d1201fbd681cd6638392cbefaba74a48449567331888fc7e5401a7f575b58db"
+  },
+  "limitations": [
+    "A full 30-run evaluation has not been completed under the final guarded configuration.",
+    "The two automated checks assess tool usage and reported efficiency. Additional model explanations can still contain errors; the unit guard does not validate prose."
+  ]
+}

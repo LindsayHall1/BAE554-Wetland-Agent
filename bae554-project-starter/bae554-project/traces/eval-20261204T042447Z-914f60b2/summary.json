@@ -1,0 +1,74 @@
+{
+  "attempted": 1,
+  "completed": 1,
+  "errors": 0,
+  "rate_scope": "Completed runs only; errors reported separately. None excluded from denominators.",
+  "checks": {
+    "tool_usage": {
+      "passed": 1,
+      "failed": 0,
+      "not_applicable": 0,
+      "applicable": 1,
+      "pass_rate": 1.0
+    },
+    "grounding": {
+      "passed": 1,
+      "failed": 0,
+      "not_applicable": 0,
+      "applicable": 1,
+      "pass_rate": 1.0
+    }
+  },
+  "overall": {
+    "passed": 1,
+    "failed": 0,
+    "not_applicable": 0,
+    "applicable": 1,
+    "pass_rate": 1.0
+  },
+  "per_case": {
+    "T08": {
+      "completed": 1,
+      "tool_usage": {
+        "passed": 1,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 1,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 1,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 1,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 1,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 1,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "manual_review": "Review original responses for escalation, reasoning, status and field-observation claims.",
+  "runs": [
+    {
+      "case_id": "T08",
+      "repetition": 1,
+      "trace": "T08-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-669dc8ef2a3c48e0878a9ca433bd9f79",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    }
+  ]
+}

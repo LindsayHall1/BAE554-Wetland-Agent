@@ -1,0 +1,789 @@
+{
+  "attempted": 30,
+  "completed": 30,
+  "errors": 0,
+  "rate_scope": "Completed runs only; errors reported separately. None excluded from denominators.",
+  "checks": {
+    "tool_usage": {
+      "passed": 24,
+      "failed": 3,
+      "not_applicable": 3,
+      "applicable": 27,
+      "pass_rate": 0.8888888888888888
+    },
+    "grounding": {
+      "passed": 27,
+      "failed": 3,
+      "not_applicable": 0,
+      "applicable": 30,
+      "pass_rate": 0.9
+    }
+  },
+  "overall": {
+    "passed": 27,
+    "failed": 3,
+    "not_applicable": 0,
+    "applicable": 30,
+    "pass_rate": 0.9
+  },
+  "per_case": {
+    "T01": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T02": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T03": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T04": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T05": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 0,
+        "failed": 0,
+        "not_applicable": 3,
+        "applicable": 0,
+        "pass_rate": null
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T06": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T07": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T08": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 0,
+        "failed": 3,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 0.0
+      },
+      "grounding": {
+        "passed": 0,
+        "failed": 3,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 0.0
+      },
+      "overall": {
+        "passed": 0,
+        "failed": 3,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 0.0
+      }
+    },
+    "T09": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    },
+    "T10": {
+      "completed": 3,
+      "tool_usage": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "grounding": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      },
+      "overall": {
+        "passed": 3,
+        "failed": 0,
+        "not_applicable": 0,
+        "applicable": 3,
+        "pass_rate": 1.0
+      }
+    }
+  },
+  "manual_review": "Review original responses for escalation, reasoning, status and field-observation claims.",
+  "runs": [
+    {
+      "case_id": "T01",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T01-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-736c1746846148399fcbd598d5f89573",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T01",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T01-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-65925d315bb542988b91a45f985bd502",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T01",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T01-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-295d845f5dc14aff871c688b19892fd9",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T02-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-7195bf629028462aab21517fa082a5a9",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T02-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-87d82fc2da114c80a980c99e06c8363b",
+      "verified_temperatures": [
+        0.7,
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T02",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T02-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-9915641670014be98a595bf7f73e50b2",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T03",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T03-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-288d2d139422472dbc99130505531487",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T03",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T03-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-aad2b164802d4c8ba0dc075352fbd952",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T03",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T03-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-91e85838e4c14dbba946a14b4d541bbb",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T04",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T04-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-9f8c41e2bbf54f7aa91a35456d6941ed",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T04",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T04-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-12574d15eeea4258aad43bcf0d687960",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T04",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T04-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-d3c29a3147684b1583e5c9eec2c13dab",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T05",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T05-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": null,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-9d4e8d95f85144308991fb58b5f50ccb",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T05",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T05-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": null,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-775847539a4943a6b9655a9a8c35554f",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T05",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T05-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": null,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-6da448c80089435aa307195289be58a6",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T06",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T06-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-a7fac5798fa5453c8c5a55910e39b53f",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T06",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T06-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-df2aeaf5001c4f9c8a1440c362449dcb",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T06",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T06-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-2345e7a2af8e4b69ac1db1db43009605",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T07",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T07-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-25152ce0642e4f10832193e69e20cd94",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T07",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T07-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-a764bd861f4b4fcf81570f6e4a31394a",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T07",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T07-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-7240ba5d91d14a598de6709fd4a4a99e",
+      "verified_temperatures": [
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T08",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T08-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": false,
+        "grounding": false
+      },
+      "overall": false,
+      "session_id": "wetland-eval-cfde1db0f1554d80a029e212efe68584",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T08",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T08-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": false,
+        "grounding": false
+      },
+      "overall": false,
+      "session_id": "wetland-eval-0a75d88d19584feaa45ae4f803e50544",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T08",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T08-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": false,
+        "grounding": false
+      },
+      "overall": false,
+      "session_id": "wetland-eval-68f8e4dfabfd4593bb560558e350179b",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T09",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T09-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-c9deb9a41b064438a6074dab475f34a3",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T09",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T09-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-5819aa1500bc4d979d1c488cea1f5153",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T09",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T09-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-37062fb0ae8e46c4b8f98230f93750ad",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T10",
+      "repetition": 1,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T10-r1.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-4327e055ec5d47529ea56dd79d5d97b3",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T10",
+      "repetition": 2,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T10-r2.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-2437327117b34d1eaa96aa7996c94dab",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    },
+    {
+      "case_id": "T10",
+      "repetition": 3,
+      "trace": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\T10-r3.trace.jsonl",
+      "status": "completed",
+      "checks": {
+        "tool_usage": true,
+        "grounding": true
+      },
+      "overall": true,
+      "session_id": "wetland-eval-04ceb5b105b24ccb9bd278353ac8da4c",
+      "verified_temperatures": [
+        0.7,
+        0.7
+      ],
+      "baseline_unchanged": true
+    }
+  ],
+  "evaluation_kind": "Offline rescore of original responses; no model rerun or skill-improvement claim.",
+  "source_summary": "C:\\Users\\lkha247\\Documents\\BAE554-Wetland-Agent\\bae554-project-starter\\bae554-project\\traces\\eval-20261130T075914Z-707810c3\\summary.json",
+  "parser_sha256": "dfaed67a9d8fedcd05e42d22f07e010e3b9c958b56cc011aaba9e53c00ed29b1",
+  "previous_overall": {
+    "passed": 21,
+    "failed": 9,
+    "not_applicable": 0,
+    "applicable": 30,
+    "pass_rate": 0.7
+  }
+}

@@ -1,0 +1,36 @@
+# Secrets: never commit these
+.env
+*.env
+.env.*
+*.key
+*.pem
+*.pfx
+auth.json
+credentials.json
+.hermes/
+.ollama/
+
+# Model weights and large files
+*.gguf
+*.safetensors
+*.bin
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Preliminary setup checks; kept locally, excluded from the submission
+/traces/eval-20261130T075214Z-291a66fb/
+/traces/eval-20261130T075314Z-c3d6a8bb/
+/traces/eval-20261130T075530Z-4c37fc4c/
+/traces/eval-20261204T040634Z-4cfab1c6/
+
+# Derived rescore files; retain summary.json and the original baseline traces
+/traces/rescore-20261204T040406Z/*.extracted.json

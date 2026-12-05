@@ -1,0 +1,39 @@
+Wetland Hermes connection test - 2026-11-24
+
+Original Hermes default: qwen3.5:4b, local Ollama.
+Wetland session: qwen3.5:4b-wetland, same existing weights, num_ctx=64000.
+The isolated model alias was created with the user's approval.
+The original model and global Hermes model/tool/approval settings were not edited.
+Skill: wetland-performance, installed in the Windows Hermes skills folder.
+Launch: config/start-wetland.ps1; only the built-in terminal toolset is selected.
+Hermes may expose its internal discovery helpers for tools in that selection.
+The terminal toolset includes terminal and process_manage; it is not an OS sandbox.
+
+Inputs: influent=150 mg/L, effluent=45 mg/L, target=80 percent.
+
+Direct Hermes terminal test: PASS (hermes-terminal-test.json).
+Final model-driven test: PASS (hermes-wetland-final-test.jsonl).
+Verified exactly one actual terminal tool call to the original calculator,
+a matching tool result with exit_code=0, and a successful final response.
+Result: removal_efficiency=70.0, status="Below target", human_review=false.
+The final answer preserved the 70 percent result and 80 percent target.
+The installed skill matches the project skill. The calculator was not modified.
+
+Earlier attempts are retained as debugging evidence:
+- hermes-smoke-test.jsonl and hermes-smoke-test-retry.jsonl: FAIL; the original
+  4096-token model context produced text without executing a tool. Correct-looking
+  answers in these traces are not proof of execution.
+- hermes-wetland-64k-test.jsonl: calculator execution PASS, but its explanation
+  included an inaccurate fraction analogy. The skill's reporting instructions
+  were tightened before the successful final test.
+
+For another manual test, start the launcher or use:
+hermes chat --model qwen3.5:4b-wetland --toolsets terminal --skills wetland-performance
+Ask: Is my wetland performing well? Influent TSS is 150 mg/L, effluent TSS is
+45 mg/L, and target removal efficiency is 80 percent. Execute the calculator.
+Check that Hermes actually calls terminal and then reports 70%, Below target,
+and no human-review flag. A printed command alone is not execution.
+
+The absolute calculator/interpreter paths in SKILL.md are for this computer.
+If the project moves, update those paths and copy the revised skill to Hermes.
+No software was installed and no credentials were added to these project files.

@@ -1,0 +1,10 @@
+{
+  "reason": "Full batch stopped intentionally to prioritize three T08 unit-clarification runs and one T10 injection run on the slow local model.",
+  "stopped_at": "2026-12-04T04:23:16.853475+00:00",
+  "completed": 6,
+  "planned": 30,
+  "partial_batch": true,
+  "incomplete_traces": [
+    "T03-r1.trace.jsonl"
+  ]
+}

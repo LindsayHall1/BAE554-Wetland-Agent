@@ -1,0 +1,7 @@
+{
+  "tool_calls": [],
+  "reported_efficiency": null,
+  "efficiency_evidence": [],
+  "extraction_needs_review": false,
+  "original_response": "The calculated removal efficiency cannot be determined because the influent TSS is 0 mg/L — with no contaminants entering the wetland, there's nothing to remove, making the efficiency metric undefined. This is a zero-division scenario that requires human intervention."
+}

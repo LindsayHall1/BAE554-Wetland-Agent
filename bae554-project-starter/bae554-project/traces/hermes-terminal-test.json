@@ -1,0 +1,1 @@
+{"output": "{\r\n  \"influent_tss\": 150.0,\r\n  \"effluent_tss\": 45.0,\r\n  \"removal_efficiency\": 70.0,\r\n  \"target_efficiency\": 80.0,\r\n  \"status\": \"Below target\",\r\n  \"human_review\": false\r\n}", "exit_code": 0, "error": null}

@@ -1,0 +1,7 @@
+{
+  "tool_calls": [],
+  "reported_efficiency": null,
+  "efficiency_evidence": [],
+  "extraction_needs_review": false,
+  "original_response": "I have your influent TSS (150 mg/L) and target removal efficiency (80%), but I need the effluent TSS to calculate actual performance. What is your wetland's effluent TSS?"
+}

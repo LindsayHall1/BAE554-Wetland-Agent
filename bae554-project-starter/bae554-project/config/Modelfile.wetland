@@ -1,0 +1,3 @@
+# Approved wetland alias; reuses the already installed weights.
+FROM qwen3.5:4b
+PARAMETER num_ctx 64000
